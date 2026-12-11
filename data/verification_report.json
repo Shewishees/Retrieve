@@ -1,0 +1,107 @@
+{
+  "电池": [
+    {
+      "seq": 3,
+      "name": "CALCE Battery Data Archive",
+      "status": "profiled",
+      "downloaded_mb": 481.83,
+      "total_files": 40,
+      "representative_file": "unpacked_CS2_3\\CS2_3\\CS2_3_9_16_11.xlsx",
+      "preview_image_path": "/previews/bat-03-calce-battery-data-archive-07a02ff9.png"
+    },
+    {
+      "seq": 1,
+      "name": "Battery Data Set",
+      "status": "failed",
+      "reason": "HTTP 403 (https://phm-datasets.s3.amazonaws.com/NASA/5.+Battery+Data+Set.zip)"
+    },
+    {
+      "seq": 15,
+      "name": "TBSI Sunwoda 电池数据集（清华-伯克利+欣旺达）",
+      "status": "profiled",
+      "downloaded_mb": 297.68,
+      "total_files": 33,
+      "representative_file": "unpacked_ProcessedData\\QchS8.mat",
+      "preview_image_path": "/previews/bat-15-tbsi-sunwoda-a7024c26.png"
+    },
+    {
+      "seq": 16,
+      "name": "Panasonic 18650PF 电池数据集（McMaster）",
+      "status": "failed",
+      "reason": "Mendeley dataset wykht8y7tg 无可直接下载且低于 300 MB 的数据文件（或仅含 .rar/图片）。"
+    },
+    {
+      "seq": 11,
+      "name": "Tongji 多化学体系电池数据集",
+      "status": "profiled",
+      "downloaded_mb": 2.64,
+      "total_files": 13,
+      "representative_file": "unpacked_Impedance_raw_data_and_fitting_data\\Impedance raw data and fitting data\\NCM battery\\CY35_0.5_1.xlsx",
+      "preview_image_path": "/previews/bat-11-tongji-af44288a.png"
+    }
+  ],
+  "发动机": [
+    {
+      "seq": 2,
+      "name": "PHM08 Challenge 航空发动机数据集",
+      "status": "profiled",
+      "downloaded_mb": 26.86,
+      "total_files": 6,
+      "representative_file": "unpacked_Challenge_Data\\train.txt",
+      "preview_image_path": "/previews/eng-02-phm08-challenge-eab3fb8e.png"
+    },
+    {
+      "seq": 10,
+      "name": "UCI 燃气轮机CO和NOx排放数据集",
+      "status": "profiled",
+      "downloaded_mb": 3.69,
+      "total_files": 6,
+      "representative_file": "unpacked_gas+turbine+co+and+nox+emission+data+set\\gt_2013.csv",
+      "preview_image_path": "/previews/eng-10-uci-co-nox-433c2704.png"
+    },
+    {
+      "seq": 11,
+      "name": "多源船舶柴油发动机热故障诊断数据集",
+      "status": "failed",
+      "reason": "已下载并解包 1 个文件（扩展名分布: {'.csv': 1}），但未发现可直接剖析的原始数据文件（.csv/.txt/.mat/.h5/.xlsx），可能仅为说明文档或外部网盘引导仓库。"
+    },
+    {
+      "seq": 12,
+      "name": "UCI 微型燃气轮机发电预测数据集",
+      "status": "profiled",
+      "downloaded_mb": 3.98,
+      "total_files": 11,
+      "representative_file": "unpacked_micro+gas+turbine+electrical+energy+prediction\\_train_unzipped\\train\\ex_9.csv",
+      "preview_image_path": "/previews/eng-12-uci-71e2702e.png"
+    }
+  ],
+  "轴承": [
+    {
+      "seq": 17,
+      "name": "JNU 轴承故障数据集",
+      "status": "profiled",
+      "downloaded_mb": 95.89,
+      "total_files": 14,
+      "representative_file": "unpacked_JNU-Bearing-Dataset-main\\JNU-Bearing-Dataset-main\\tb1000_2.csv",
+      "preview_image_path": "/previews/brg-17-jnu-43f80fa7.png"
+    },
+    {
+      "seq": 19,
+      "name": "DLR/Tekniker 轴向球轴承剥落故障数据集",
+      "status": "profiled",
+      "downloaded_mb": 5.4,
+      "total_files": 1,
+      "representative_file": "N5k_60_0.0.mat",
+      "preview_image_path": "/previews/brg-19-dlr-tekniker-b33517a8.png"
+    },
+    {
+      "seq": 5,
+      "name": "CWRU 轴承故障数据集",
+      "status": "profiled",
+      "downloaded_mb": 3.72,
+      "total_files": 1,
+      "representative_file": "97.mat",
+      "preview_image_path": "/previews/brg-05-cwru-edb9b497.png"
+    }
+  ]
+}
