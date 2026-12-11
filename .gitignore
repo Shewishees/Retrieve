@@ -22,3 +22,4 @@ frontend/.vite/
 
 # TypeScript incremental build cache
 frontend/tsconfig.tsbuildinfo
+frontend/dist/

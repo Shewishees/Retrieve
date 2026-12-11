@@ -8,8 +8,10 @@ import type {
   SynonymsResponse,
 } from "@/types/dataset";
 
+const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL || "").replace(/\/+$/, "");
+
 async function request<T = unknown>(url: string, options: RequestInit = {}): Promise<T> {
-  const resp = await fetch(url, options);
+  const resp = await fetch(`${API_BASE_URL}${url}`, options);
   if (!resp.ok) {
     let msg = `HTTP ${resp.status}`;
     try {

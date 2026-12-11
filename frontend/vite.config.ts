@@ -3,8 +3,10 @@ import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 import { defineConfig } from "vite";
 
+const isVercel = Boolean(process.env.VERCEL);
+
 export default defineConfig({
-  base: "/static/",
+  base: isVercel ? "/" : "/static/",
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {
@@ -12,7 +14,7 @@ export default defineConfig({
     },
   },
   build: {
-    outDir: "../app/static",
+    outDir: isVercel ? "dist" : "../app/static",
     emptyOutDir: true,
     sourcemap: false,
     rollupOptions: {
